@@ -1,0 +1,7 @@
+# machine-local state: never committed
+handoffs/
+memory-snapshots/
+PROJECT_MEMORY*.md
+.leak-terms
+__pycache__/
+.DS_Store

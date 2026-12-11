@@ -1,0 +1,10 @@
+# PROJECT_MEMORY — <project>
+Publication: local-only, untracked. Operational facts, decisions and rationale only.
+
+## Standing decisions
+- <decisions that stay binding; entries under a "Standing" heading are never auto-archived>
+
+## YYYY-MM-DD [agent] <title>
+- <what changed, decisions and why, new conventions>
+Backlog:
+1. <what, why, what gates it>
